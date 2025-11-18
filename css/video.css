@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500&display=swap');
+
+*{
+  box-sizing: border-box;
+  outline: none; border:none;
+  transition: all .2s linear;
+}
+
+.videogallery {
+    color: black;
+    margin:auto;
+    padding-bottom: 5%;
+    text-decoration: none;
+    text-transform: capitalize;
+    padding: 3rem 0;
+}
+
+.videocontainer {
+  max-height: 100vh;
+  display: flex;
+  align-items: center;
+  width: auto;
+  background: transparent;
+  margin:auto;
+  /*background:linear-gradient(90deg, #fff 60%, #eee 40.1%);*/
+}
+
+@media (min-width: 576px) {
+  .videocontainer {
+    max-width: 540px;
+  }
+}
+@media (min-width: 768px) {
+  .videocontainer {
+    max-width: 720px;
+  }
+}
+@media (min-width: 992px) {
+  .videocontainer {
+    max-width: 960px;
+  }
+}
+@media (min-width: 1200px) {
+  .videocontainer {
+    max-width: 1140px;
+  }
+}
+@media (min-width: 1400px) {
+  .videocontainer {
+    max-width: 1320px;
+  }
+}
+
+.videocontainer .side-bar{
+  width:400px;
+}
+
+.container .side-bar.active{
+  display: none;
+}
+
+.videocontainer .side-bar .list{
+  display: flex;
+  flex-flow: column;
+  align-items: flex-start;
+}
+
+.videocontainer .side-bar .list li{
+  padding:10px 0;
+  font-size: 20px;
+  cursor: pointer;
+  position: relative;
+  list-style: none;
+}
+
+/* Strike Through Effect on hover.*/
+/*
+.videocontainer .side-bar .list li::before{
+  content: '';
+  position: absolute;
+  top:50%;
+  transform: translateY(-50%);
+  left:-5px;
+  width: 0%;
+  height: 1px;
+  background-color: white;
+  transition: width .2s linear .2s;
+}
+*/
+
+.videocontainer .side-bar .list li.active,
+.videocontainer .side-bar .list li:hover{
+  font-size: 30px;
+}
+
+.videocontainer .side-bar .list li.active::before,
+.videocontainer .side-bar .list li:hover::before{
+  right: -5px;
+  width: 105%;
+}
+
+.videocontainer .video-container{
+  flex:1;
+}
+
+.videocontainer .video-container video{
+  width: 100%;
+  object-fit: cover;
+}
+
+
+@media (max-width:1200px){
+  .videocontainer{
+    position: relative;
+    align-items: center;
+  }
+
+  .videocontainer .side-bar{
+    top:0; left:-110%;
+    height: 100%;
+    z-index: 10;
+    padding:30px;
+    align-items: center;
+  }
+
+  .videocontainer .side-bar .list{
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    text-align: center !important;
+  }
+
+}
+
+@media (max-width:450px){
+
+  .videocontainer{
+    padding:20px;
+  }
+
+  .videocontainer .side-bar{
+    width: 300px;
+  }
+
+  .videocontainer .side-bar .list li{
+    font-size: 15px;
+    text-align: center !important;
+  }
+
+  .videocontainer .side-bar .list li.active{
+    font-size: 20px;
+    text-align: center !important;
+  }
+
+}

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="Portfolio for Matthew Coulton, headshot and portrait photographer." />
+        <meta name="author" content="Matthew Coulton" />
+        <title>Matthew Coulton</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Varela+Round" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet" />
+        <!--Adobe Website Fonts-->
+        <link rel="stylesheet" href="https://use.typekit.net/vpw1fgq.css">
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+        <link rel="stylesheet" href="css/video.css" />
+    </head>
+    <body id="page-top">
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+            <div class="container px-4 px-lg-5">
+                <a class="navbar-brand" href="/index.html">Matthew Coulton</a>
+                <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="directing.html">Directing</a></li>
+                        <li class="nav-item"><a class="nav-link" href="acting.html">Acting</a></li>
+                        <li class="nav-item"><a class="nav-link" href="movement-directing.html">Movement</a></li>
+                        <li class="nav-item"><a class="nav-link" href="https://photography.matthewcoulton.co.uk">Photography</a></li>
+                        <!--<li class="nav-item"><a class="nav-link" href="teaching.html">Teaching</a></li>-->
+                        <!--<li class="nav-item"><a class="nav-link" href="about.html">About</a></li>-->
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- Masthead-->
+        <header class="masthead mfl-masthead">
+            <div class="container px-4 px-lg-5 d-flex h-100 align-items-center justify-content-center">
+                <div class="d-flex justify-content-center">
+                    <div class="text-center">
+                        <!--<h2 class="text-white mx-auto mt-2 mb-5">Director | Actor | Movement Director</h2>-->
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!--Video Gallery-->
+              
+        <section class="videogallery bg-light text-black align-items-center px-3 px-lg-3" id="showreel">
+            <h2 class="mb-5 text-center">MADE FROM LOVE: THEATRE DELI R&D 2024 - ARCHIVE FOOTAGE</h2>
+            <div class="videocontainer">
+      
+                <div class="video-container">
+                  <video src="troublestrife/video/MFL Theatre Deli R&D Archive 1080.mp4" controls></video>
+                </div>
+      
+            </div>
+          
+      
+            <!--Video Gallery Scripts-->
+            <script>
+      
+            let sideBar = document.querySelector('.videocontainer .side-bar');
+      
+            let video = document.querySelector('.videocontainer .video-container video');
+            let videoLinks = document.querySelectorAll('.videocontainer .side-bar .list li');
+      
+            videoLinks.forEach(link =>{
+                link.onclick = () =>{
+                    let src = link.getAttribute('data-src');
+                    video.src = src;
+                    sideBar.classList.remove('active');
+                    videoLinks.forEach(remove =>{remove.classList.remove('active')});
+                    link.classList.add('active');
+                }
+            })
+      
+            </script>
+      
+        </section>
+
+        <!-- Contact-->
+        <section class="contact-section">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5">
+                    <div class="col-md-4 mb-3 mb-md-0">
+                        <div class="card py-4 h-100">
+                            <div class="card-body text-center">
+                                <i class="fas fa-envelope text-primary mb-2"></i>
+                                <h4 class="text-uppercase m-0">Performance Actors Agency</h4>
+                                <hr class="my-4 mx-auto" />
+                                <div class="small text-black-50"><a href="mailto:info@performanceactors.co.uk">Email</a></div>
+                                <br>
+                                <div class="small text-black-50"><a href="www.performanceactors.co.uk">Website</a></div>
+                                <br>
+                                <div class="small text-black-50">137 Goswell Road, London, EC1V 7ET</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3 mb-md-0">
+                        <div class="card py-4 h-100">
+                            <div class="card-body text-center">
+                                <i class="fas fa-envelope text-primary mb-2"></i>
+                                <h4 class="text-uppercase m-0">Matthew Coulton</h4>
+                                <hr class="my-4 mx-auto" />
+                                <div class="small text-black-50"><a href="contact.html">Contact</a></div>
+                                <br>
+                                <div class="small text-black-50"><a href="https://app.spotlight.com/8615-4506-3434">Spotlight</a></div>
+                                <br>
+                                <div class="small text-black-50"><a href="https://photography.matthewcoulton.co.uk">Photography Website</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3 mb-md-0">
+                        <div class="card py-4 h-100">
+                            <div class="card-body text-center">
+                                <i class="fas fa-map-marked-alt text-primary mb-2"></i>
+                                <h4 class="text-uppercase m-0">Trouble & Strife</h4>
+                                <hr class="my-4 mx-auto" />
+                                <div class="small text-black-50"><a href="mailto:info@troublestrife.com">Email</a></div>
+                                <br>
+                                <div class="small text-black-50"><a href="www.troublestrife.com">Website</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="social d-flex justify-content-center">
+                    <a class="mx-2" href="https://www.instagram.com/matthew_coulton"><i class="fab fa-instagram"></i></a>
+                    <a class="mx-2" href="https://app.spotlight.com/8615-4506-3434"><img class="img-width-fluid" src="assets/img/spotlight-logo-.webp" /></a>
+                    <a class="mx-2" href="contact.html#contact"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </section>
+        <!-- Footer-->
+        <footer class="footer bg-black small text-center text-white-50"><div class="container px-4 px-lg-5">Copyright &copy; Matthew Coulton 2025</div></footer>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
+        <!-- * *                               SB Forms JS                               * *-->
+        <!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->
+        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
+        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+    </body>
+</html>
